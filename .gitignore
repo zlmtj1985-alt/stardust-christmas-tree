@@ -1,3 +1,0 @@
-.env / .env.* / *.env / secrets.json / config.local.* / *.pem / *.key
-node_modules/ / dist/
-photos/ / music/ / videos/ / *.mp3 / *.mp4 ...
